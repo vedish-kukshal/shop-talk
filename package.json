@@ -1,0 +1,16 @@
+{
+  "name": "shop-talk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Say what you want in plain words. Get the trade word, a prompt that uses it, and the repo that does it.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "doctor": "node skills/shop-talk/engine/shop-talk.mjs doctor",
+    "test": "node --test --test-concurrency=4 test/*.test.mjs",
+    "verify": "node skills/shop-talk/engine/shop-talk.mjs verify",
+    "site": "node site/build.mjs",
+    "site:open": "node site/build.mjs && node site/serve.mjs"
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every word in the shop: the Shop Talk board</title>
+<meta name="description" content="All {{WORDS}} trade words in Shop Talk on one wall. Drag to move around, zoom in, search in plain words, and copy what to ask for.">
+<meta name="theme-color" content="#0F5C4C">{{SHARE}}
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/rest.css">
+<link rel="stylesheet" href="../css/board.css">
+</head>
+<body class="board">
+<header>
+  <a class="sign" href="../" aria-label="Shop Talk, back to the shop"><i></i><i></i><b>Shop Talk</b></a>
+  <nav aria-label="Main"><a href="../#how">How<span> it works</span></a><a href="../#numbers">Numbers</a><a href="./" aria-current="page"><span>All </span>words</a><a class="get" href="../#get">Get it<span> free</span></a></nav>
+</header>
+<main>
+  <div class="view-port" tabindex="0" role="group" aria-label="The word wall. Drag to move, scroll to zoom, or use the arrow, plus and minus keys."><div class="map"></div></div>
+  <form class="desk" role="search">
+    <label for="s">Describe it badly, or pick a trade</label>
+    <div class="line"><input id="s" type="search" autocomplete="off" spellcheck="false" maxlength="120" placeholder="it slides in, but one by one"><button type="submit">Find it</button></div>
+    <p class="found" aria-live="polite">{{WORDS}} words from {{FIELDS}} trades. Drag the wall to look around.</p>
+    <div class="trades"></div>
+    <div class="zoom"><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="all">See it all</button></div>
+  </form>
+  <aside class="card-out" aria-live="polite" hidden><button type="button" class="shut" aria-label="Put the tag back">Put it back</button><p class="trade"></p><h2></h2><p class="means"></p><p class="not"></p><p class="prompt"></p><button type="button" class="install">Copy what to ask</button><p class="src"></p></aside>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../js/words.js"></script>
+<script src="../js/board.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+/* The word wall: six rooms painted on one long wall that you can drag and zoom. Sizes are in map pixels. */
+.board { overflow: hidden; height: 100vh; height: 100dvh; background: var(--ink); }
+.board main { position: fixed; inset: 0; display: flex; flex-direction: column; }
+.view-port { flex: 1; position: relative; overflow: hidden; cursor: grab; touch-action: none; background: var(--ink); } .view-port.drag { cursor: grabbing; } .view-port:focus-visible { outline-offset: -4px; box-shadow: inset 0 0 0 7px var(--cream); }
+.map { position: absolute; left: 0; top: 0; width: 5400px; height: 3000px; transform-origin: 0 0; display: grid; grid-template-columns: repeat(3, 1800px); grid-template-rows: repeat(2, 1500px); user-select: none; -webkit-user-select: none; }
+.bay-b { position: relative; overflow: hidden; background: url(../img/plaster.webp) 0 0 / 900px, var(--w); color: var(--f, var(--ink)); }
+.bay-b::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 210px; background: url(../img/plaster.webp) 0 0 / 900px, var(--d); border-top: 16px solid var(--e); }
+.bay-b h2 { position: absolute; left: 70px; bottom: 26px; z-index: 2; font: 900 190px/.8 Archivo; font-stretch: 74%; letter-spacing: -.025em; color: var(--cream); white-space: nowrap; padding-bottom: 14px; }
+.bay-b > img { position: absolute; z-index: 2; pointer-events: none; height: auto; }
+.rack { position: absolute; left: 60px; right: 60px; top: 170px; display: grid; grid-template-columns: repeat(8, 1fr); gap: 46px 18px; }
+.rack::before { content: ''; position: absolute; left: -60px; right: -60px; top: -4px; bottom: 0; background: repeating-linear-gradient(#f0cd7a 0 5px, #b17f25 5px 9px, #7d5514 9px 12px, #0000 12px 256px); }
+.t { position: relative; height: 210px; padding: 66px 14px 12px; text-align: left; display: flex; align-items: flex-start; font: 820 31px/.98 Archivo; font-stretch: 78%; letter-spacing: -.012em; color: var(--ink); transform-origin: 50% 0; transition: rotate .7s var(--out), opacity .4s; overflow-wrap: anywhere; hyphens: manual; }
+.t::before { content: ''; position: absolute; inset: 22px 0 0; z-index: -1; background: url(../img/plaster.webp) 0 0 / 600px, var(--cream); clip-path: polygon(17% 0, 83% 0, 100% 17%, 100% 100%, 0 100%, 0 17%); transition: background-color .3s; }
+.t::after { content: ''; position: absolute; left: 50%; top: -8px; width: 16px; height: 52px; margin-left: -8px; border: 4px solid var(--brass); border-radius: 20px; }
+.t { z-index: 0; } .t:nth-child(3n) { rotate: 1.6deg; } .t:nth-child(4n+1) { rotate: -1.8deg; } .t:hover { rotate: 5deg; }
+.t.on::before, .t:focus-visible::before { background-color: #FFD04F; background-blend-mode: multiply; } .t:focus-visible { outline: 6px solid var(--ink); box-shadow: 0 0 0 6px var(--cream); }
+.map.seek .t { opacity: .22; } .map.seek .t.hit { opacity: 1; } .map.seek .t.hit::before { background-color: #FFD04F; background-blend-mode: multiply; }
+.shopbay ol { position: absolute; left: 860px; top: 420px; width: 860px; padding: 0; list-style: none; color: var(--cream); counter-reset: n; } .shopbay li { counter-increment: n; font-size: 34px; line-height: 1.3; padding-left: 86px; position: relative; margin-bottom: 38px; } .shopbay li::before { content: counter(n); position: absolute; left: 0; top: 2px; font: 900 84px/.8 Archivo; font-stretch: 78%; color: #FFD27A; } .shopbay li b { font-weight: 800; }
+.shopbay p { position: absolute; left: 70px; top: 130px; width: 1660px; font: 850 168px/.88 Archivo; font-stretch: 76%; letter-spacing: -.028em; color: var(--cream); }
+
+/* the counter along the bottom */
+.desk { position: relative; z-index: 5; background: url(../img/plaster.webp) 0 0 / 900px, var(--cream); border-top: 10px solid var(--red); padding: 16px clamp(16px, 2.6vw, 44px) 18px; display: grid; grid-template-columns: minmax(340px, 560px) 1fr; column-gap: 40px; align-items: end; }
+.desk label { font: 750 17px/1.2 Archivo; font-stretch: 90%; } .desk .line { grid-column: 1; } .desk .line input { font-size: 24px; padding: 8px 0; min-height: 50px; -webkit-appearance: none; appearance: none; } .desk .line button { font-size: 17px; padding: 0 22px; margin: 0 0 6px; }
+.found { grid-column: 2; grid-row: 1; font-size: 16px; } .trades { grid-column: 2; grid-row: 2; display: flex; flex-wrap: wrap; gap: 0 26px; } .trades button { min-height: 48px; font: 750 22px/1 Archivo; font-stretch: 82%; position: relative; } .trades button::after { content: ''; position: absolute; left: 0; right: 0; bottom: 6px; height: 3px; background: var(--red); transform: scaleX(0); transform-origin: left; transition: transform .6s var(--out); } .trades button:hover::after, .trades button[aria-pressed=true]::after { transform: scaleX(1); }
+.zoom { position: absolute; z-index: 4; right: clamp(16px, 2.6vw, 44px); bottom: calc(100% + 26px); display: flex; background: var(--ink); color: var(--cream); } .zoom button { min-width: 48px; min-height: 48px; padding: 0 14px; font-weight: 700; font-size: 16px; } .zoom button:nth-child(-n+2) { font-size: 24px; } .zoom button:hover { color: #FFD04F; }
+
+/* the tag you took down */
+.card-out { position: absolute; z-index: 6; right: clamp(16px, 2.6vw, 44px); top: 92px; width: min(430px, calc(100vw - 32px)); max-height: calc(100dvh - 260px); overflow-y: auto; background: url(../img/plaster.webp) 0 0 / 700px, var(--cream); color: var(--ink); padding: 58px 28px 22px; clip-path: polygon(15% 0, 85% 0, 100% 48px, 100% 100%, 0 100%, 0 48px); transform-origin: 50% -40px; } .card-out[hidden] { display: none; }
+.card-out h2 { font: 850 50px/.92 Archivo; font-stretch: 77%; letter-spacing: -.022em; margin: 2px 0 12px; overflow-wrap: anywhere; } .card-out p { font-size: 17px; line-height: 1.4; } .card-out p + p { margin-top: 10px; } .card-out .trade { font-weight: 700; color: #8F2212; } .card-out .means { font-weight: 650; font-size: 19px; line-height: 1.28; } .card-out .install { font-size: 18px; padding: 16px 20px; margin: 16px 0 6px; width: 100%; } .card-out .src { font-size: 15px; } .shut { position: absolute; right: 22px; top: 48px; min-height: 44px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; font-size: 15px; }
+
+@media (max-width: 860px) {
+  .desk { grid-template-columns: 1fr; padding: 10px 14px 10px; } .found, .trades { grid-column: 1; grid-row: auto; } .found { font-size: 15px; margin-top: 4px; min-height: 1.45em; } .desk .line input { font-size: 18px; } .trades { flex-wrap: nowrap; overflow-x: auto; gap: 20px; margin: 0 -14px; padding: 0 14px; scrollbar-width: none; } .trades button { white-space: nowrap; font-size: 18px; min-height: 44px; }
+  .zoom { bottom: calc(100% + 20px); right: 12px; } .card-out { top: 74px; right: 16px; padding: 52px 20px 14px; max-height: calc(100dvh - 300px); } .card-out h2 { font-size: 38px; }
+}
+@media (max-height: 640px) { .found { display: none; } .card-out { top: 60px; max-height: calc(100dvh - 180px); } }

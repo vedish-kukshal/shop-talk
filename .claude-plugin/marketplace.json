@@ -1,0 +1,5 @@
+{
+  "name": "shop-talk",
+  "owner": { "name": "Vedish Kukshal" },
+  "plugins": [{ "name": "shop-talk", "source": "./", "description": "The right trade word for what you mean, shared by every chat." }]
+}

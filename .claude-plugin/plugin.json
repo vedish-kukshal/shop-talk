@@ -1,0 +1,8 @@
+{
+  "name": "shop-talk",
+  "version": "0.1.0",
+  "description": "Say what you want in plain words. Get the trade word, a prompt that uses it, and the repo that does it.",
+  "author": { "name": "Vedish Kukshal", "url": "https://github.com/vedish-kukshal" },
+  "license": "MIT",
+  "keywords": ["vocabulary", "prompting", "glossary", "reverse-dictionary"]
+}

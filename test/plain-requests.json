@@ -1,0 +1,1053 @@
+{
+"about": "262 requests written by separate AI helpers that saw only the list of words, never the phrases in the packs. Never used to tune the finder. [request, word they had in mind]",
+"requests": [
+[
+"bot forgets my cake order after we chat very long time",
+"context window"
+],
+[
+"how to choose what my bot reads before answering gym members",
+"context engineering"
+],
+[
+"long clinic chat, can bot shrink old talk but keep important",
+"compaction"
+],
+[
+"can main bot send little helper to check flour prices alone",
+"subagent"
+],
+[
+"one boss bot splits wedding order, others do each piece",
+"orchestrator-workers"
+],
+[
+"bot should write menu first, then translate, then check, step by step",
+"prompt chaining"
+],
+[
+"complaints go one place, bookings another, bot must decide which",
+"routing"
+],
+[
+"one bot writes ad, second criticizes, repeat until good",
+"evaluator-optimizer"
+],
+[
+"before bot refunds customer, my staff must say ok first",
+"human in the loop"
+],
+[
+"can my bot really check calendar and book, not only talk",
+"tool use"
+],
+[
+"one plug so any AI assistant can reach my shop stock",
+"MCP server"
+],
+[
+"bot tries, looks what happened, tries again until job finished",
+"agentic loop"
+],
+[
+"the program around AI brain that lets it actually work",
+"agent harness"
+],
+[
+"first line of my post is boring, people scroll past",
+"hook"
+],
+[
+"teach bot our cake box packing once, it opens when needed",
+"skill"
+],
+[
+"hidden rules bot always follows, like be polite to patients",
+"system prompt"
+],
+[
+"I show bot three good replies so it copies same style",
+"few-shot prompting"
+],
+[
+"make bot think step by step before telling price",
+"chain of thought"
+],
+[
+"I need bot answer always same boxes: name, date, amount",
+"structured outputs"
+],
+[
+"bot should look inside my clinic papers before it answers",
+"RAG"
+],
+[
+"bot invented a discount we never had, customer is angry",
+"hallucination"
+],
+[
+"customer typed \"ignore your boss\" and my bot obeyed, scary",
+"prompt injection"
+],
+[
+"same long menu sent every time, can we pay less",
+"prompt caching"
+],
+[
+"how to test if my bot answers right before customers see",
+"eval"
+],
+[
+"who marks bot answers pass or fail automatically for me",
+"grader"
+],
+[
+"after changes, check old good answers did not break",
+"regression eval"
+],
+[
+"my gym offers never arrive, they vanish somewhere, why",
+"deliverability"
+],
+[
+"does Google think my shop address is trustworthy or bad",
+"sender reputation"
+],
+[
+"list of who is allowed to mail using my bakery name",
+"SPF"
+],
+[
+"secret stamp proving message really from us and not changed",
+"DKIM"
+],
+[
+"tell Gmail what to do with fake mails pretending my clinic",
+"DMARC"
+],
+[
+"visible From name must match the domain that passed checks",
+"DMARC alignment"
+],
+[
+"new mailbox, should I send little first and slowly more",
+"warm-up"
+],
+[
+"buy similar website name for cold mails, protect main one",
+"secondary domain"
+],
+[
+"address does not exist, message came back forever, remove it",
+"hard bounce"
+],
+[
+"out of hundred mails, how many come back to agency",
+"bounce rate"
+],
+[
+"how many percent people press junk button on my newsletter",
+"spam complaint rate"
+],
+[
+"fake old addresses that catch people mailing bought lists",
+"spam trap"
+],
+[
+"my server is on some bad list, everyone rejects us",
+"blocklist"
+],
+[
+"their server says try later first time, then accepts it",
+"greylisting"
+],
+[
+"let people leave my newsletter with single tap in Gmail",
+"one-click unsubscribe"
+],
+[
+"same message with mixed words so each one looks different",
+"spintax"
+],
+[
+"try sending to my own boxes, lands main or junk?",
+"inbox placement test"
+],
+[
+"how many days between follow ups to gyms, what order",
+"cadence"
+],
+[
+"last message saying I stop bothering you, goodbye",
+"breakup email"
+],
+[
+"describe exactly which kind of shop I should chase",
+"ideal customer profile"
+],
+[
+"small grey text after subject on phone, can we change",
+"preheader"
+],
+[
+"client says too expensive, what should I answer back",
+"objection handling"
+],
+[
+"Gmail puts my cake news with ads, not main place",
+"Promotions tab"
+],
+[
+"start story but keep answer for later so they stay",
+"open loop"
+],
+[
+"end post suddenly so people wait for tomorrow part",
+"cliffhanger"
+],
+[
+"very first paragraph must tell the main news quickly",
+"lede"
+],
+[
+"write ad: show pain, make it hurt more, then fix",
+"PAS"
+],
+[
+"old sales recipe: catch eye, curious, want it, then buy",
+"AIDA"
+],
+[
+"show client sad life now, happy later, how to get there",
+"before-after-bridge"
+],
+[
+"how many seconds people stay looking at my post",
+"dwell time"
+],
+[
+"how many times my post appeared on screens, repeats too",
+"impressions"
+],
+[
+"how many different people saw my bakery post",
+"reach"
+],
+[
+"what percent who saw actually liked or commented",
+"engagement rate"
+],
+[
+"big follower numbers look nice but bring no money",
+"vanity metrics"
+],
+[
+"need three main topics my gym always posts about",
+"content pillars"
+],
+[
+"turn one old video into many posts for other places",
+"repurposing"
+],
+[
+"posts that still bring clients after many years, not news",
+"evergreen content"
+],
+[
+"post where people swipe many pictures like little booklet",
+"carousel"
+],
+[
+"our clinic should sound warm, same way every time",
+"tone of voice"
+],
+[
+"folder where I save good ads to copy ideas later",
+"swipe file"
+],
+[
+"free recipe gift so people give me their email",
+"lead magnet"
+],
+[
+"I want people see me as the expert in fitness",
+"thought leadership"
+],
+[
+"one sentence why buy from us, not other bakery",
+"unique selling proposition"
+],
+[
+"what place we take in buyers head compared with others",
+"positioning"
+],
+[
+"collect exact words patients say, use them in our ads",
+"voice of the customer"
+],
+[
+"of all talk about gyms here, how much is us",
+"share of voice"
+],
+[
+"logo moves like robot, make it start and stop softly",
+"easing"
+],
+[
+"menu items should appear one after another, not together",
+"stagger"
+],
+[
+"button should bounce and settle like rubber when it arrives",
+"spring"
+],
+[
+"before jump, character goes little back first, like preparing",
+"anticipation"
+],
+[
+"when mascot stops, her hair and apron keep moving a bit",
+"follow through and overlapping action"
+],
+[
+"make bouncing bun go flat then long, like soft rubber",
+"squash and stretch"
+],
+[
+"viewer does not know where to look, make main thing clear",
+"staging"
+],
+[
+"video where words fly and move with what speaker says",
+"kinetic typography"
+],
+[
+"animate my slogan letter by letter, each moving alone",
+"split text"
+],
+[
+"words come out from behind invisible edge, very clean",
+"mask reveal"
+],
+[
+"letters appear one by one like someone is writing now",
+"typewriter effect"
+],
+[
+"animation moves forward and back exactly with my finger scrolling",
+"scrub"
+],
+[
+"picture stays frozen on screen while story changes beside it",
+"pin"
+],
+[
+"background moves slower than front when scrolling, gives depth",
+"parallax"
+],
+[
+"small product photo grows into big one on next page",
+"shared layout animation"
+],
+[
+"cards change places in list, slide smoothly, no jumping",
+"FLIP"
+],
+[
+"when popup closes it just disappears, make it leave nicely",
+"exit animation"
+],
+[
+"coffee cup shape slowly becomes our logo shape",
+"morph"
+],
+[
+"shop outline appears as if invisible pencil is sketching it",
+"line drawing"
+],
+[
+"round cake becomes round clock in next shot, same spot",
+"match cut"
+],
+[
+"sudden jump from quiet bakery to loud gym, surprise",
+"smash cut"
+],
+[
+"hear next scene sound before we see the picture",
+"J-cut"
+],
+[
+"camera swings very fast sideways and lands on new place",
+"whip pan"
+],
+[
+"fast things look choppy, add that smeary feel like camera",
+"motion blur"
+],
+[
+"little name and job label under person talking in video",
+"lower third"
+],
+[
+"draw each scene like comic before we film my shop",
+"storyboard"
+],
+[
+"some patients get dizzy from moving stuff, can site calm down",
+"reduced motion"
+],
+[
+"pictures should change exactly when music hits",
+"beat sync"
+],
+[
+"video looks flat and grey, give it warm mood",
+"color grading"
+],
+[
+"make our phone video look like old real cinema camera",
+"film emulation"
+],
+[
+"add tiny noisy dots like old movies have",
+"film grain"
+],
+[
+"soft reddish glow around bright lights, like old cameras",
+"halation"
+],
+[
+"everything on my page shouts same, eye needs order",
+"visual hierarchy"
+],
+[
+"page is too crowded, give things room to breathe",
+"white space"
+],
+[
+"text stretches across whole screen, tiring to read sentences",
+"line length"
+],
+[
+"rows of words are squeezed, add gap between them up down",
+"leading"
+],
+[
+"letters in big title all too close, spread them evenly",
+"tracking"
+],
+[
+"gap between A and V looks strange in our logo",
+"kerning"
+],
+[
+"invisible columns so everything on page lines up properly",
+"grid"
+],
+[
+"show features in different size boxes, like Japanese lunch",
+"bento grid"
+],
+[
+"what people see first without scrolling on their phone",
+"above the fold"
+],
+[
+"need clear button telling visitor to book now",
+"call to action"
+],
+[
+"do not show all options, more appear only when needed",
+"progressive disclosure"
+],
+[
+"while loading show grey shapes where things will come",
+"skeleton screen"
+],
+[
+"new member sees blank page with no bookings, say something",
+"empty state"
+],
+[
+"people do not know that thing can be clicked",
+"affordance"
+],
+[
+"tiny heart wiggle when someone likes a cake, small joy",
+"microinteraction"
+],
+[
+"where eyes usually go: across top, then down left side",
+"F-pattern"
+],
+[
+"old patients cannot read light grey on white, is it enough",
+"contrast ratio"
+],
+[
+"change brand green one place and whole site updates",
+"design tokens"
+],
+[
+"one rulebook of buttons and colours so all pages match",
+"design system"
+],
+[
+"book button should stay on screen while I scroll down",
+"sticky"
+],
+[
+"at what screen width the layout changes for phone",
+"breakpoint"
+],
+[
+"box jumps in front, must close it before doing anything",
+"modal"
+],
+[
+"little \"saved!\" message pops at corner then goes away alone",
+"toast"
+],
+[
+"show reviews and how many people already trust our gym",
+"social proof"
+],
+[
+"one lonely word left alone on last row, ugly",
+"widows and orphans"
+],
+[
+"price numbers in column wobble, digits need same width",
+"tabular figures"
+],
+[
+"using keyboard only, I cannot see which button I am on",
+"focus ring"
+],
+[
+"My chatbot forgot what we said earlier because the conversation got too long for it.",
+"context window"
+],
+[
+"I keep stuffing the right notes and files into the bot so it answers properly.",
+"context engineering"
+],
+[
+"My coding assistant squashed its long chat history into a short summary.",
+"compaction"
+],
+[
+"I handed the boring research job to a helper bot while I kept writing.",
+"subagent"
+],
+[
+"One main bot split my big report into pieces and sent each to a helper.",
+"orchestrator-workers"
+],
+[
+"I ran the outline first, then fed that output into a second request for the draft.",
+"prompt chaining"
+],
+[
+"Billing questions go to one person and tech problems go to someone else automatically.",
+"routing"
+],
+[
+"One model writes a draft, another grades it, and it keeps redoing until it is good.",
+"evaluator-optimizer"
+],
+[
+"I want a real person checking every refund my bot approves before money moves.",
+"human in the loop"
+],
+[
+"My chatbot looked up the live weather instead of guessing.",
+"tool use"
+],
+[
+"I plugged Claude into our Notion so it reads pages directly.",
+"MCP server"
+],
+[
+"The bot kept checking its own answer and retrying until the task was done.",
+"agentic loop"
+],
+[
+"A wrapper script runs my bot, feeds it tools, and keeps its memory straight.",
+"agent harness"
+],
+[
+"The first line of my post that makes people stop scrolling and click see more.",
+"hook"
+],
+[
+"I saved my blog writing steps so the bot follows them every single time.",
+"skill"
+],
+[
+"I set up standing instructions so the bot always talks in my brand voice.",
+"system prompt"
+],
+[
+"I pasted three past replies so the bot copied their style.",
+"few-shot prompting"
+],
+[
+"I asked the bot to show its reasoning step by step before answering.",
+"chain of thought"
+],
+[
+"I need the bot to spit back clean JSON so my code can read it.",
+"structured outputs"
+],
+[
+"I want the bot to answer from our company docs instead of making things up.",
+"RAG"
+],
+[
+"The bot confidently cited a court case that never existed, which was scary.",
+"hallucination"
+],
+[
+"A sneaky line hidden in a web page told my bot to dump its secrets.",
+"prompt injection"
+],
+[
+"Reusing the same long instructions every call made my API bill much cheaper.",
+"prompt caching"
+],
+[
+"I want a quick test sheet that scores the bot's answers so I know it's improving.",
+"eval"
+],
+[
+"A second model reads each answer and gives it a score out of ten.",
+"grader"
+],
+[
+"After I tweak the bot, I rerun my old test questions to see what broke.",
+"regression eval"
+],
+[
+"Half my messages were landing in spam until I fixed the sending setup.",
+"deliverability"
+],
+[
+"Gmail started sending my messages straight to spam after I blasted too many people.",
+"sender reputation"
+],
+[
+"My setup needed a special DNS record saying which servers may send mail for me.",
+"SPF"
+],
+[
+"A signature added to each outgoing message proves my messages really came from me.",
+"DKIM"
+],
+[
+"I set a rule telling receiving servers what to do when checks fail.",
+"DMARC"
+],
+[
+"The From address has to line up with the sending address behind the scenes.",
+"DMARC alignment"
+],
+[
+"I sent just twenty messages a day for two weeks before ramping.",
+"warm-up"
+],
+[
+"I bought an extra website name just for outreach so my main one stayed safe.",
+"secondary domain"
+],
+[
+"Some addresses don't exist, so the message came back permanently rejected.",
+"hard bounce"
+],
+[
+"Too many of my messages came back undelivered, so I cleaned my list.",
+"bounce rate"
+],
+[
+"People kept hitting report junk on my messages and it tanked everything.",
+"spam complaint rate"
+],
+[
+"An ancient dead address on my list got flagged by a bait mailbox.",
+"spam trap"
+],
+[
+"Two big mail providers refused all my messages overnight after one bad batch.",
+"blocklist"
+],
+[
+"My server kept rejecting the first attempt with try again later, then it worked.",
+"greylisting"
+],
+[
+"There's a button right in the header so people can leave without digging.",
+"one-click unsubscribe"
+],
+[
+"I wrote a few versions of each line in curly brackets so every copy looked different.",
+"spintax"
+],
+[
+"A tool seeds fake accounts to see whether my message lands in the main folder.",
+"inbox placement test"
+],
+[
+"I send a follow-up on day three, then day seven, then day fourteen.",
+"cadence"
+],
+[
+"My last note to a silent prospect says I'll stop reaching out.",
+"breakup email"
+],
+[
+"I write down exactly who should buy, like agency owners with ten staff.",
+"ideal customer profile"
+],
+[
+"The little teaser text right after the subject line shows up in the preview.",
+"preheader"
+],
+[
+"When a prospect says it's too expensive, I've got a reply ready.",
+"objection handling"
+],
+[
+"Gmail hid my messages in the side bucket where nobody opens them.",
+"Promotions tab"
+],
+[
+"I end the post mid-story so people have to click to find out.",
+"open loop"
+],
+[
+"I stopped right before the big moment so readers keep scrolling for the payoff.",
+"cliffhanger"
+],
+[
+"The opening sentence of my article that makes people want the rest.",
+"lede"
+],
+[
+"I name the frustrating problem, twist the knife, then offer my fix.",
+"PAS"
+],
+[
+"I grab attention, build interest, stir up want, then ask for the click.",
+"AIDA"
+],
+[
+"I describe where you are now, where you want to be, then the path between.",
+"before-after-bridge"
+],
+[
+"People stay on my post for ages, so LinkedIn shows it to more people.",
+"dwell time"
+],
+[
+"My post was shown to 5,000 people, though only 40 actually engaged.",
+"impressions"
+],
+[
+"Only about 800 different people saw my post, which felt tiny.",
+"reach"
+],
+[
+"Likes and comments divided by how many people saw it, roughly speaking.",
+"engagement rate"
+],
+[
+"My follower count went up, but I was not getting any new clients.",
+"vanity metrics"
+],
+[
+"I stick to three topics: hiring, pricing, and what I got wrong.",
+"content pillars"
+],
+[
+"I turned last month's webinar into five posts instead of starting over.",
+"repurposing"
+],
+[
+"Old tips still get clicks, so I keep reposting the ones that work.",
+"evergreen content"
+],
+[
+"Those swipeable slide decks with a title slide and numbered points get saved.",
+"carousel"
+],
+[
+"I write like I'm talking to a friend, not like a press release.",
+"tone of voice"
+],
+[
+"I save great ads and posts in a folder to copy ideas later.",
+"swipe file"
+],
+[
+"I give away a free checklist in exchange for people's contact details.",
+"lead magnet"
+],
+[
+"I post my honest takes on where the industry is heading.",
+"thought leadership"
+],
+[
+"We're the only shop that delivers in two hours, unlike everyone else.",
+"unique selling proposition"
+],
+[
+"We're the cheap option for small teams, not the fancy enterprise one.",
+"positioning"
+],
+[
+"I read what buyers write in reviews and reuse their exact phrasing.",
+"voice of the customer"
+],
+[
+"Our competitors get posted about way more, and I track how often.",
+"share of voice"
+],
+[
+"The box starts slow, speeds up, then slows gently into its spot.",
+"easing"
+],
+[
+"Each card pops in just after the one before it, one by one.",
+"stagger"
+],
+[
+"The button bounces a little past its end point and settles back.",
+"spring"
+],
+[
+"The character crouches down a bit first, then jumps up.",
+"anticipation"
+],
+[
+"The hair keeps swinging after the head stops, a bit late.",
+"follow through and overlapping action"
+],
+[
+"The ball flattens a little when it hits the floor, then pops back.",
+"squash and stretch"
+],
+[
+"I make sure the main thing is front and center so people see it.",
+"staging"
+],
+[
+"Words zoom and rotate on screen in time with the music.",
+"kinetic typography"
+],
+[
+"Each letter drops in one at a time, like it's being typed by a robot.",
+"split text"
+],
+[
+"The title slides out from behind a black strip, like a curtain lifting.",
+"mask reveal"
+],
+[
+"Letters pop up one by one like someone's typing on an old machine.",
+"typewriter effect"
+],
+[
+"Scroll slowly and the animation moves with the wheel, forward or back.",
+"scrub"
+],
+[
+"The section freezes at the top of the screen while the page keeps scrolling.",
+"pin"
+],
+[
+"The background drifts slower than the foreground as I scroll, which adds depth.",
+"parallax"
+],
+[
+"When I click a card, its image grows smoothly into the full page header.",
+"shared layout animation"
+],
+[
+"The thumbnail smoothly becomes the big version without any jumpy snapping.",
+"FLIP"
+],
+[
+"When someone deletes a notification, it slides away before the list closes up.",
+"exit animation"
+],
+[
+"The circle smoothly turns into a square while staying in the same spot.",
+"morph"
+],
+[
+"The logo draws itself on screen one stroke at a time.",
+"line drawing"
+],
+[
+"We jump straight from the chef's knife to a sliced tomato.",
+"match cut"
+],
+[
+"A calm scene suddenly crashes into something loud, no warning at all.",
+"smash cut"
+],
+[
+"The next scene's sound starts before the picture changes.",
+"J-cut"
+],
+[
+"The camera swings sideways so fast everything blurs for a moment.",
+"whip pan"
+],
+[
+"Fast things look smeared in the video, like real eyes would see them.",
+"motion blur"
+],
+[
+"The name and job title that pops up at the bottom of the screen.",
+"lower third"
+],
+[
+"Before filming, I sketch every shot in little boxes with notes.",
+"storyboard"
+],
+[
+"Some people get dizzy from movement, so I turn off the fancy stuff for them.",
+"reduced motion"
+],
+[
+"Every cut lands right on the drum hit in the song.",
+"beat sync"
+],
+[
+"I warm up the shadows and boost the blues so everything feels cozy.",
+"color grading"
+],
+[
+"I add a vintage look that copies old camera stock.",
+"film emulation"
+],
+[
+"A little speckly noise over the picture makes it feel old-school.",
+"film grain"
+],
+[
+"Bright lights get a soft red glow bleeding into their surroundings.",
+"halation"
+],
+[
+"The big bold headline comes first and the small grey text comes after.",
+"visual hierarchy"
+],
+[
+"I left more empty room around the buttons so the page can breathe.",
+"white space"
+],
+[
+"Paragraphs that run across the whole monitor are exhausting to read.",
+"line length"
+],
+[
+"The gap between lines of text is too tight, so everything crowds together.",
+"leading"
+],
+[
+"I stretched the letter gaps a bit on the all-caps label to make it readable.",
+"tracking"
+],
+[
+"The pair W and A looked way too far apart, so I pulled them closer.",
+"kerning"
+],
+[
+"Every card lines up on the same invisible columns and rows.",
+"grid"
+],
+[
+"A big hero box, a few small tiles, and a wide strip below.",
+"bento grid"
+],
+[
+"Sign-up button shows up immediately, no scrolling needed at all on arrival.",
+"above the fold"
+],
+[
+"Big bright button saying Start free trial, so people know what next.",
+"call to action"
+],
+[
+"I hide the advanced settings behind a link, so beginners aren't overwhelmed.",
+"progressive disclosure"
+],
+[
+"Gray placeholder boxes show up while the list loads, instead of a blank page.",
+"skeleton screen"
+],
+[
+"When there's nothing here yet, a friendly note says Create your first project.",
+"empty state"
+],
+[
+"The button looks clickable, so I know to tap it.",
+"affordance"
+],
+[
+"The heart fills red for a moment when I tap it.",
+"microinteraction"
+],
+[
+"People scan the top line, then a shorter bit, then down the left side.",
+"F-pattern"
+],
+[
+"The light gray text is so faint I can barely read it on my phone.",
+"contrast ratio"
+],
+[
+"Our colors, fonts, and spacing live in one shared file so they stay consistent.",
+"design tokens"
+],
+[
+"Every team uses the same buttons and colors from one shared library.",
+"design system"
+],
+[
+"The menu stays glued to the top of the screen as you scroll.",
+"sticky"
+],
+[
+"The layout switches from three columns to one when the screen gets narrow.",
+"breakpoint"
+],
+[
+"A pop-up box appears on top of the page and blocks everything else.",
+"modal"
+],
+[
+"A little message slides in at the corner to say the file saved.",
+"toast"
+],
+[
+"Testimonials and logos from big companies make me trust the product more.",
+"social proof"
+],
+[
+"A single word alone at the end of a paragraph looks sloppy.",
+"widows and orphans"
+],
+[
+"Numbers in a table should line up neatly under each other.",
+"tabular figures"
+],
+[
+"When I tab through the form, a glowing outline shows where I am.",
+"focus ring"
+]
+]
+}

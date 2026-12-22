@@ -1,0 +1,125 @@
+{
+ "pablo": {
+  "file": "File:Velázquez - Pablo de Valladolid (Museo del Prado, 1636-37).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_Pablo_de_Valladolid_(Museo_del_Prado,_1636-37).jpg",
+  "licence": "Public domain",
+  "artist": "Diego Velázquez",
+  "size": [
+   1768,
+   3051
+  ],
+  "mb": 6.8
+ },
+ "tailor": {
+  "file": "File:Giovanni Battista Moroni - The Tailor (1565-1570).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Moroni_-_The_Tailor_(1565-1570).jpg",
+  "licence": "Public domain",
+  "artist": "Giovanni Battista Moroni",
+  "size": [
+   1920,
+   2522
+  ],
+  "mb": 1.94
+ },
+ "swan": {
+  "file": "File:De bedreigde zwaan Rijksmuseum SK-A-4.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:De_bedreigde_zwaan_Rijksmuseum_SK-A-4.jpeg",
+  "licence": "CC0",
+  "artist": "Jan Asselijn",
+  "size": [
+   1920,
+   1619
+  ],
+  "mb": 0.71
+ },
+ "fifer": {
+  "file": "File:Manet, Edouard - Young Flautist, or The Fifer, 1866 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Manet,_Edouard_-_Young_Flautist,_or_The_Fifer,_1866_(2).jpg",
+  "licence": "Public domain",
+  "artist": "Édouard Manet",
+  "size": [
+   1920,
+   3276
+  ],
+  "mb": 0.88
+ },
+ "yawn": {
+  "file": "File:Joseph Ducreux (French) - Self-Portrait, Yawning - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Ducreux_(French)_-_Self-Portrait,_Yawning_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "artist": "Joseph Ducreux",
+  "size": [
+   1920,
+   2497
+  ],
+  "mb": 1.4
+ },
+ "hush": {
+  "file": "File:Joseph Ducreux — The Discreet One.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Ducreux_%E2%80%94_The_Discreet_One.jpg",
+  "licence": "Public domain",
+  "artist": "Joseph Ducreux",
+  "size": [
+   1920,
+   2384
+  ],
+  "mb": 0.62
+ },
+ "merry": {
+  "file": "File:Een schutter die een berkenmeier vasthoudt, bekend als ‘De vrolijke drinker’, SK-A-135.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Een_schutter_die_een_berkenmeier_vasthoudt,_bekend_als_%E2%80%98De_vrolijke_drinker%E2%80%99,_SK-A-135.jpg",
+  "licence": "CC0",
+  "artist": "Frans Hals",
+  "size": [
+   1920,
+   2254
+  ],
+  "mb": 1.21
+ },
+ "courbet": {
+  "file": "File:Gustave Courbet - Le Désespéré (1843).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Le_D%C3%A9sesp%C3%A9r%C3%A9_(1843).jpg",
+  "licence": "Public domain",
+  "artist": "Gustave Courbet",
+  "size": [
+   1500,
+   1228
+  ],
+  "mb": 0.39
+ },
+ "actor": {
+  "file": "File:Philibert Rouvière as Hamlet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Philibert_Rouvi%C3%A8re_as_Hamlet.jpg",
+  "licence": "Public domain",
+  "artist": "Édouard Manet",
+  "size": [
+   1920,
+   3367
+  ],
+  "mb": 0.92
+ },
+ "geese": {
+  "file": "File:Facsimile Painting of Geese, Tomb of Nefermaat and Itet MET DT226227.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Facsimile_Painting_of_Geese,_Tomb_of_Nefermaat_and_Itet_MET_DT226227.jpg",
+  "licence": "CC0",
+  "artist": "Charles K. Wilkinson"
+ },
+ "wanderer": {
+  "file": "File:Caspar David Friedrich - Wanderer above the Sea of Fog.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+  "licence": "Public domain",
+  "artist": "Caspar David Friedrich"
+ },
+ "horse": {
+  "file": "File:Whistlejacket by George Stubbs edit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Whistlejacket_by_George_Stubbs_edit.jpg",
+  "licence": "Public domain",
+  "artist": "George Stubbs"
+ },
+ "fish": {
+  "file": "File:Ichthyologie; ou, Histoire naturelle des poissons (Plate 208) (7064526417).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ichthyologie;_ou,_Histoire_naturelle_des_poissons_(Plate_208)_(7064526417).jpg",
+  "licence": "Public domain",
+  "artist": "Marcus Elieser Bloch"
+ }
+}

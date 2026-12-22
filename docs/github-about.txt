@@ -1,0 +1,5 @@
+Description:
+Say it in plain words, get the word the trade uses. A master vocabulary skill for Claude Code, for any field.
+
+Topics:
+claude-code, claude-skill, vocabulary, reverse-dictionary, prompt-engineering, physics, video-editing, motion-design, gsap, nodejs, zero-dependency

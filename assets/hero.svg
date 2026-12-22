@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t">
+<title id="t">Shop Talk. You say: make the words come in one by one. The trade says: stagger.</title>
+<rect width="1200" height="520" fill="#f4efe4"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1f2a24">
+<text x="64" y="104" font-size="64" font-weight="700">Shop Talk</text>
+<text x="64" y="146" font-size="24" fill="#59645c">The right word for what you mean.</text>
+</g>
+<line x1="64" y1="188" x2="1136" y2="188" stroke="#1f2a24" stroke-width="2"/>
+<g font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#59645c"><text x="64" y="224">You say</text><text x="720" y="224">The trade says</text></g>
+<g font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#1f2a24">
+<text x="64" y="282">“make the cards come in one by one”</text>
+<text x="64" y="346">“page freezes while the content changes”</text>
+<text x="64" y="410">“new inbox, start sending slowly”</text>
+<text x="64" y="474">“first line that makes people stop”</text>
+</g>
+<g font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#b3401f">
+<text x="720" y="285">stagger</text><text x="720" y="349">pin</text><text x="720" y="413">warm-up</text><text x="720" y="477">hook</text>
+</g>
+<g stroke="#c9bfa9" stroke-width="1"><line x1="64" y1="308" x2="1136" y2="308"/><line x1="64" y1="372" x2="1136" y2="372"/><line x1="64" y1="436" x2="1136" y2="436"/></g>
+</svg>
