@@ -2,6 +2,8 @@
   <img src="./assets/banner.jpg" width="100%" alt="Talk like a master builder. A red shop with a black and cream floor. A customer from a Velázquez painting says the boxes should show up one at a time, and the shopkeeper behind the counter hands over a paper tag that reads stagger.">
 </p>
 
+**Live site: [shoptalk.vedishkukshal.com](https://shoptalk.vedishkukshal.com)**
+
 **Shop Talk** is a master vocabulary skill for Claude Code (Anthropic's coding assistant). You describe something in your own words, about any kind of work. It gives you the word that trade uses, says what it means, rewrites your request with it, and does the job from the better request. You can't look up a word you don't know, so this looks it up from the other side.
 
 277 words from 11 trades come with it. For anything else, from law to sewing, the chat you are in names the word, proves it on a real page, and keeps it for every chat after.
